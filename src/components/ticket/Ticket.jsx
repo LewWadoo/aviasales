@@ -1,11 +1,11 @@
-import React from 'react';
+import React from "react";
 
-import TicketTable from '../ticket-table';
+import TicketTable from "../ticket-table";
 
-import classes from './Ticket.module.scss';
-import logo from './S7 Logo.png';
+import classes from "./Ticket.module.scss";
+import logo from "./S7 Logo.png";
 
-const Ticket = () => {
+function Ticket() {
   return (
     <li className={classes.ticket}>
       <div className={classes.header}>
@@ -16,6 +16,6 @@ const Ticket = () => {
       <TicketTable />
     </li>
   );
-};
+}
 
 export default Ticket;

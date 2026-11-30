@@ -1,9 +1,9 @@
-import React from 'react';
-import './Ticket-table.scss';
+import React from "react";
+import "./Ticket-table.scss";
 
-import TicketColumn from '../ticket-column';
+import TicketColumn from "../ticket-column";
 
-const TicketTable = () => {
+function TicketTable() {
   return (
     <div className="ticket-table">
       <TicketColumn title="MOW – HKT" value="10:45 – 08:00" />
@@ -11,6 +11,6 @@ const TicketTable = () => {
       <TicketColumn title="2 пересадки" value="HKG, JNB" />
     </div>
   );
-};
+}
 
 export default TicketTable;

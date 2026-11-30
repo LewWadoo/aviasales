@@ -1,9 +1,9 @@
-import React from 'react';
+import React from "react";
 
-import './App.scss';
-import Header from '../header';
-import Ticket from '../ticket';
-import Checkbox from '../checkbox';
+import "./App.scss";
+import Header from "../header";
+import Ticket from "../ticket";
+import Checkbox from "../checkbox";
 
 function App() {
   return (
@@ -20,10 +20,12 @@ function App() {
         </div>
         <div className="tickets">
           <div className="sort">
-            <button className="sort-button left" autoFocus>
+            <button type="button" className="sort-button left">
               самый дешевый
             </button>
-            <button className="sort-button right">самый быстрый</button>
+            <button type="button" className="sort-button right">
+              самый быстрый
+            </button>
           </div>
           <ul className="ticket-list">
             <Ticket />
